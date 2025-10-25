@@ -1,0 +1,5 @@
+{
+  "name": "Clarity Writer AI",
+  "description": "An AI-powered writing assistant with a grammar corrector, text summarizer, and vocabulary tools. Get real-time corrections with tone control, understand changes with explanations, summarize long texts, and get word definitions with synonyms and example sentences.",
+  "requestFramePermissions": []
+}
